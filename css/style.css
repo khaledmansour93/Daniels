@@ -1,0 +1,896 @@
+:root {
+  --main-color: #fff;
+  --black: #000;
+  --light-black: #111;
+  --light-black-2: #1c1c1c;
+  --light-black-3: #222;
+  --heading-color: #343434;
+  --text-color: #748182;
+  --light-gray: #f4f4f4;
+  --light-gray-2: #f7f7f7;
+  --light-gray-3: #eee;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.home {
+  background-image: url("../imgs/bg.jpg");
+  background-size: cover;
+}
+
+.home .home-layer {
+  background-color: rgba(0, 0, 0, 0.65);
+}
+
+.logo {
+  letter-spacing: 0.0625rem;
+}
+
+.logo,
+.services .service-card .title {
+  font-size: 1.125rem;
+}
+
+.logo,
+.logo:focus,
+.logo:hover {
+  color: var(--light-black-2);
+}
+
+.logo,
+.about .content .subtitle,
+.portfolio .photo .photo-layer .title,
+.team .team-card .team-card-content .title {
+  text-transform: uppercase;
+}
+
+.logo,
+.home .home-layer .home-content .title,
+.about .content .title,
+.services .service-card .title {
+  font-weight: 800;
+}
+
+.logo,
+.home .home-layer .home-content .title,
+.home .home-layer .home-content .content,
+.about .content .title,
+.about .content .skills .item .skill-progress .skill,
+.section-title,
+.services .service-card .title,
+.portfolio .photo .photo-layer .title,
+.testimonials .testimonial-item .author,
+.counters .counter-card .count,
+.team .team-card .team-card-content .name,
+.team .team-card .team-card-content .title,
+.contact .contact-card .contact-info {
+  font-family: "Montserrat", sans-serif;
+}
+
+.home .home-layer .home-content .title,
+.home .home-layer .home-content .content,
+.home .home-layer .social-media-icons li a,
+.team .team-card .team-card-content .name,
+.team .team-card .team-card-content .title {
+  color: var(--main-color);
+}
+
+.navbar-toggle,
+.contact .contact-form .form-field {
+  border: 0;
+}
+
+.navbar-toggle:focus,
+.contact .contact-form .form-field:focus {
+  box-shadow: none;
+}
+
+.navbar-toggle-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2817, 17, 17, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 13h22M4 19h22'/%3e%3c/svg%3e");
+}
+
+.nav-collapse,
+.services .service-card .title,
+.services .service-card .content {
+  text-align: center;
+}
+
+.navbar-item,
+.about .content .skills .item .skill-progress .skill,
+.about .content .buttons a .about-btn,
+.contact .contact-form .submit-btn,
+footer .copyright {
+  font-size: 0.8125rem;
+}
+
+.navbar-expand-lg .navbar-nav .navbar-link {
+  display: inline-block;
+  --bs-nav-link-padding-y: 0;
+}
+
+.navbar-link,
+.about .photo,
+.section-title,
+.portfolio .portfolio-navbar-link,
+.portfolio .photo {
+  position: relative;
+}
+
+.navbar-link::after {
+  background-color: var(--light-black-3);
+}
+
+.navbar-link::after,
+.portfolio .portfolio-navbar-link::after {
+  width: 0;
+  height: 0.125rem;
+  transition: width 0.5s;
+}
+
+.navbar-link::after,
+.section-title::after,
+.portfolio .portfolio-navbar-link::after {
+  bottom: 0;
+}
+
+.navbar-link::after,
+.about .photo::after,
+.section-title::after,
+.portfolio .portfolio-navbar-link::after,
+.portfolio .photo .photo-layer {
+  position: absolute;
+}
+
+.navbar-link::after,
+.about .content .subtitle,
+.section-title::after,
+.portfolio .portfolio-navbar-link::after {
+  display: block;
+}
+
+.navbar-link::after,
+.home .home-layer .home-content .content::after,
+.about .photo::after,
+.section-title::after,
+.portfolio .portfolio-navbar-link::after {
+  content: "";
+}
+
+.navbar-link.active::after,
+.about .photo img,
+.about .photo::after,
+.section-title::after,
+.portfolio .portfolio-navbar-link.active::after,
+.portfolio .photo img {
+  width: 100%;
+}
+
+.navbar-link,
+.navbar-link:hover,
+.navbar-link:focus,
+.navbar-nav .navbar-link.active,
+.navbar-nav .navbar-link.show {
+  color: var(--light-black);
+}
+
+.home .home-layer .home-content .title {
+  font-size: 3.125rem;
+}
+
+.home .home-layer .home-content .content {
+  font-weight: 200;
+}
+
+.home .home-layer .home-content .content,
+.about .content .title,
+.services .service-card .service-icon i,
+.counters .counter-card .icon,
+.counters .counter-card .count {
+  font-size: 1.875rem;
+}
+
+.home .home-layer .home-content .content::after {
+  animation: typing 10s infinite;
+  font-weight: 400;
+}
+
+@keyframes typing {
+  0% {
+    content: "|";
+  }
+
+  1% {
+    content: "D|";
+  }
+
+  2% {
+    content: "De|";
+  }
+
+  3% {
+    content: "Dev|";
+  }
+
+  4% {
+    content: "Deve|";
+  }
+
+  5% {
+    content: "Devel|";
+  }
+
+  6% {
+    content: "Develo|";
+  }
+
+  7% {
+    content: "Develop|";
+  }
+
+  8% {
+    content: "Develope|";
+  }
+
+  9% {
+    content: "Developer|";
+  }
+
+  10% {
+    content: "Develope|";
+  }
+
+  11% {
+    content: "Develop|";
+  }
+
+  12% {
+    content: "Develo|";
+  }
+
+  13% {
+    content: "Devel|";
+  }
+
+  14% {
+    content: "Deve|";
+  }
+
+  15% {
+    content: "Dev|";
+  }
+
+  16% {
+    content: "De|";
+  }
+
+  17% {
+    content: "D|";
+  }
+
+  18% {
+    content: "|";
+  }
+
+  19% {
+    content: "D|";
+  }
+
+  20% {
+    content: "De|";
+  }
+
+  21% {
+    content: "Des|";
+  }
+
+  22% {
+    content: "Desi|";
+  }
+
+  23% {
+    content: "Desig|";
+  }
+
+  24% {
+    content: "Design|";
+  }
+
+  25% {
+    content: "Designe|";
+  }
+
+  26% {
+    content: "Designer|";
+  }
+
+  27% {
+    content: "Designe|";
+  }
+
+  28% {
+    content: "Design|";
+  }
+
+  29% {
+    content: "Desig|";
+  }
+
+  30% {
+    content: "Desi|";
+  }
+
+  31% {
+    content: "Des|";
+  }
+
+  32% {
+    content: "De|";
+  }
+
+  33% {
+    content: "D|";
+  }
+
+  34% {
+    content: "|";
+  }
+
+  35% {
+    content: "L|";
+  }
+
+  36% {
+    content: "La|";
+  }
+
+  37% {
+    content: "Lar|";
+  }
+
+  38% {
+    content: "Larr|";
+  }
+
+  39% {
+    content: "Larry|";
+  }
+
+  40% {
+    content: "Larry |";
+  }
+
+  41% {
+    content: "Larry D|";
+  }
+
+  42% {
+    content: "Larry Da|";
+  }
+
+  43% {
+    content: "Larry Dan|";
+  }
+
+  44% {
+    content: "Larry Dani|";
+  }
+
+  45% {
+    content: "Larry Danie|";
+  }
+
+  46% {
+    content: "Larry Daniel|";
+  }
+
+  47% {
+    content: "Larry Daniels|";
+  }
+
+  48% {
+    content: "Larry Daniel|";
+  }
+
+  49% {
+    content: "Larry Danie|";
+  }
+
+  50% {
+    content: "Larry Dani|";
+  }
+
+  51% {
+    content: "Larry Dan|";
+  }
+
+  52% {
+    content: "Larry Da|";
+  }
+
+  53% {
+    content: "Larry D|";
+  }
+
+  54% {
+    content: "Larry |";
+  }
+
+  55% {
+    content: "Larry|";
+  }
+
+  56% {
+    content: "Larr|";
+  }
+
+  57% {
+    content: "Lar|";
+  }
+
+  58% {
+    content: "La|";
+  }
+
+  59% {
+    content: "L|";
+  }
+
+  60% {
+    content: "|";
+  }
+}
+
+.home .home-layer .social-media-icons li a,
+.about .content .buttons a,
+.portfolio .photo .photo-layer .portfolio-icons a {
+  text-decoration: none;
+}
+
+.home .home-layer .social-media-icons li a,
+.about .content .subtitle,
+.services .service-card .content,
+.portfolio .photo .photo-layer .portfolio-icons .portfolio-icon i,
+.contact .contact-form .form-field {
+  font-size: 0.875rem;
+}
+
+.home .home-layer .social-media-icons .social-media-icon {
+  width: 2.1875rem;
+  height: 2.1875rem;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.home .home-layer .social-media-icons .social-media-icon,
+.services .service-card .service-icon,
+.portfolio .photo .photo-layer .portfolio-icons .portfolio-icon,
+.carousel-indicators [data-bs-target] {
+  border-radius: 50%;
+}
+
+.about .photo::after {
+  left: 0;
+  bottom: -1.875rem;
+}
+
+.about .photo::after {
+  height: 100%;
+}
+
+.about .photo::after,
+.section-title::after {
+  background-image: url("../imgs/dots.png");
+  z-index: -1;
+}
+
+.about .content .title,
+.about .content .buttons a .download-btn:hover,
+.about .content .buttons a .contact-btn,
+.section-title,
+.services .service-card .title,
+.portfolio .photo .photo-layer .title,
+.portfolio .photo .photo-layer .portfolio-icons a,
+.portfolio .photo .photo-layer .portfolio-icons a:hover,
+.testimonials .testimonial-item .author,
+.counters .counter-card .count,
+.contact .contact-card .contact-card-icon i,
+.contact .contact-card .contact-info,
+.contact .contact-form .form-field,
+.contact .contact-form .submit-btn:hover {
+  color: var(--heading-color);
+}
+
+.about .content .subtitle {
+  color: #999;
+}
+
+.about .content .subtitle,
+.portfolio .photo .photo-layer .title {
+  letter-spacing: 0.125rem;
+}
+
+.about .content .subtitle,
+.services .service-card .service-icon {
+  margin-bottom: 1.25rem;
+}
+
+.about .content .description,
+.testimonials .testimonial-item .content,
+.counters .counter-card .item,
+.contact .contact-card .contact-info-details {
+  font-size: 0.9375rem;
+}
+
+.about .content .description,
+.services .service-card .content,
+.testimonials .testimonial-item .content,
+.counters .counter-card .item,
+.contact .contact-card .contact-info-details,
+footer .copyright {
+  color: var(--text-color);
+}
+
+.about .content .description span,
+.portfolio .portfolio-navbar-link,
+.portfolio .photo .photo-layer .title,
+.team .team-card .team-card-content .title {
+  font-weight: 700;
+}
+
+.home .home-layer .social-media-icons,
+.about .content .skills {
+  margin-top: 1.875rem;
+}
+
+.about .content .skills .item {
+  --bs-progress-height: 1.5rem;
+  --bs-progress-bg: var(--light-gray-2);
+  --bs-progress-border-radius: 0.3125rem;
+  box-shadow: 0 0.125rem 0.4375rem rgba(0, 0, 0, 0.15) inset;
+}
+
+.about .content .skills .item,
+.testimonials .testimonial-item .content {
+  margin-bottom: 1.875rem;
+}
+
+.about .content .skills .item .skill-progress {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.3125rem 0.625rem;
+}
+
+.about .content .skills .item .skill-progress,
+.services .service-card,
+.contact .contact-form .form-field,
+.contact .contact-form .submit-btn {
+  border-radius: 0.3125rem;
+}
+
+.about .content .skills .item .skill-progress,
+.about .content .buttons a .download-btn,
+.about .content .buttons a .contact-btn:hover,
+.services .service-card:hover .service-icon,
+.contact .contact-card:hover .contact-card-icon,
+.contact .contact-form .submit-btn,
+footer {
+  background-color: var(--light-black-2);
+}
+
+.about .content .skills .item .skill-progress .skill,
+.services .service-card .content {
+  margin-bottom: 0;
+}
+
+.about .content .skills .item .skill-progress .proficiency {
+  font-size: 0.6875rem;
+}
+
+.about .content .skills .item .web-design {
+  width: 95%;
+}
+
+.about .content .skills .item .branding {
+  width: 80%;
+}
+
+.about .content .skills .item .development {
+  width: 90%;
+}
+
+.about .content .buttons a .about-btn {
+  padding: 0.625rem 1.875rem;
+}
+
+.about .content .buttons a .about-btn,
+.contact .contact-form .submit-btn {
+  border-color: var(--light-black-2);
+}
+
+.about .content .buttons a .about-btn,
+.services .service-card .service-icon,
+.portfolio .photo .photo-layer,
+.team .team-card .photo picture img,
+.team .team-card .photo .photo-layer,
+.contact .contact-card .contact-card-icon,
+.contact .contact-card .contact-card-icon i,
+.contact .contact-form .submit-btn {
+  transition: all 0.5s;
+}
+
+.about .content .buttons a .download-btn,
+.about .content .buttons a .contact-btn:hover,
+.services .service-card:hover .service-icon,
+.portfolio .photo .photo-layer .portfolio-icons .portfolio-icon i,
+.contact .contact-card:hover .contact-card-icon i,
+.contact .contact-form .submit-btn {
+  color: var(--light-gray-3);
+}
+
+.services,
+.testimonials,
+.team {
+  background-color: var(--light-gray-2);
+}
+
+.section-title {
+  font-size: 2.5rem;
+  width: fit-content;
+  z-index: 1;
+}
+
+.section-title,
+.counters .counter-card .count {
+  font-weight: 900;
+}
+
+.section-title,
+.services .service-card .service-icon {
+  margin-inline: auto;
+}
+
+.section-title::after {
+  height: 50%;
+}
+
+.services .service-card {
+  padding: 3.125rem 1.25rem;
+  box-shadow: 0 0.625rem 1.875rem -0.5rem rgba(0, 0, 0, 0.1);
+}
+
+.services .service-card,
+.team
+  .team-card
+  .photo
+  .photo-layer
+  .social-media-icons
+  a:hover
+  .social-media-icon {
+  background-color: var(--main-color);
+}
+
+.services .service-card .service-icon {
+  width: 4.375rem;
+  height: 4.375rem;
+}
+
+.services .service-card .service-icon,
+.contact .contact-card .contact-card-icon,
+.contact .contact-form .form-field {
+  background-color: var(--light-gray);
+}
+
+.services .service-card .content,
+.testimonials .testimonial-item .content,
+footer .copyright {
+  word-spacing: 0.125rem;
+}
+
+.nav-pills .portfolio-navbar-link.active,
+.about .content .buttons a .download-btn:hover,
+.portfolio .photo .photo-layer .portfolio-icons a:hover .portfolio-icon,
+.contact .contact-form .submit-btn:hover {
+  background-color: transparent;
+}
+
+.nav-pills .portfolio-navbar-link.active,
+.portfolio .portfolio-navbar-link {
+  color: var(--light-black-3);
+}
+
+.portfolio .portfolio-navbar-link {
+  padding: 0;
+}
+
+.portfolio .portfolio-navbar-link::after,
+.portfolio .photo .photo-layer .portfolio-icons .portfolio-icon {
+  background-color: var(--light-black);
+}
+
+.portfolio .photo {
+  overflow: hidden;
+}
+
+.portfolio .photo .photo-layer {
+  transform: translateY(0.625rem);
+}
+
+.portfolio .photo .photo-layer,
+.team .team-card .photo .photo-layer {
+  left: 0.3125rem;
+  right: 0.3125rem;
+  bottom: 0.3125rem;
+  top: 0.3125rem;
+  background-color: rgba(255, 255, 255, 0.95);
+  opacity: 0;
+}
+
+.portfolio .photo:hover .photo-layer,
+.team .team-card:hover .photo .photo-layer {
+  opacity: 1;
+}
+
+.portfolio .photo:hover .photo-layer,
+.portfolio .photo:hover .photo-layer .title {
+  transform: translateY(0);
+}
+
+.portfolio .photo .photo-layer .title {
+  transform: translateY(-1rem);
+  transition: transform 0.5s;
+}
+
+.portfolio .photo .photo-layer .title,
+.testimonials .testimonial-item .title {
+  font-size: 0.75rem;
+}
+
+.portfolio .photo .photo-layer .portfolio-icons .portfolio-icon {
+  width: 1.875rem;
+  height: 1.875rem;
+}
+
+.portfolio .photo .photo-layer .portfolio-icons .portfolio-icon,
+.team
+  .team-card
+  .photo
+  .photo-layer
+  .social-media-icons
+  a:hover
+  .social-media-icon {
+  border: 1px solid var(--black);
+}
+
+.portfolio .photo .photo-layer .portfolio-icons a:hover .portfolio-icon i,
+.team
+  .team-card
+  .photo
+  .photo-layer
+  .social-media-icons
+  a:hover
+  .social-media-icon
+  i {
+  color: var(--black);
+}
+
+.testimonials .testimonial-item .author-img {
+  width: 5.625rem;
+  height: 5.625rem;
+}
+
+.testimonials .testimonial-item .author,
+.contact .contact-card .contact-info {
+  font-size: 1rem;
+}
+
+.testimonials .testimonial-item .title {
+  color: #888;
+}
+
+.carousel-indicators {
+  margin-top: 2.5rem;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 0.625rem;
+  height: 0.625rem;
+  margin-inline: 0.4375rem;
+  background-color: #d6d6d6;
+}
+
+.carousel-indicators .active,
+.carousel-indicators [data-bs-target]:hover {
+  background-color: #869791;
+}
+
+.team .team-card {
+  background-color: rgba(52, 52, 52, 0.8);
+}
+
+.team .team-card .photo:hover picture img {
+  transform: scale(1.2);
+}
+
+.team .team-card .photo .photo-layer {
+  transform: rotateY(180deg) scale(0.5);
+}
+
+.team .team-card:hover .photo .photo-layer {
+  transform: rotateY(0) scale(1);
+}
+
+.team .team-card .photo .photo-layer .social-media-icons {
+  min-height: 100%;
+}
+
+.team .team-card .photo .photo-layer .social-media-icons .social-media-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: var(--black);
+}
+
+.team .team-card .photo .photo-layer .social-media-icons .social-media-icon i,
+.team .team-card .team-card-content .title {
+  font-size: 1.25rem;
+}
+
+.team .team-card .team-card-content .name,
+.contact .contact-card .contact-card-icon i {
+  font-size: 1.5625rem;
+}
+
+.contact .contact-card .contact-card-icon {
+  width: 3.75rem;
+  height: 3.75rem;
+}
+
+.contact .contact-form .form-field {
+  padding: 0.625rem;
+}
+
+.contact .contact-form .message {
+  height: 10rem;
+  resize: none;
+}
+
+.contact .contact-form .submit-btn {
+  padding: 0.625rem 2.5rem;
+}
+
+footer {
+  padding: 1.875rem;
+}
+
+@media screen and (min-width: 768px) {
+  .home .home-layer .home-content .content {
+    font-size: 2.75rem;
+  }
+
+  .services .service-card,
+  .counters .counter-card,
+  .team .team-card,
+  .contact .contact-card {
+    min-height: 100%;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .nav-collapse {
+    text-align: start;
+  }
+
+  .navbar-item {
+    font-size: 0.875rem;
+    margin-inline: 1rem;
+  }
+
+  .navbar-expand-lg .navbar-nav .navbar-link {
+    --bs-navbar-nav-link-padding-x: 0;
+  }
+
+  .home .home-layer .home-content .content {
+    font-size: 3.75rem;
+  }
+}
